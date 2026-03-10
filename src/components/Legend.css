@@ -1,0 +1,59 @@
+.legend {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: #12132aee;
+  border: 1px solid #2a2d4a;
+  border-radius: 10px;
+  padding: 10px 14px;
+  z-index: 10;
+  display: flex;
+  gap: 12px;
+  backdrop-filter: blur(8px);
+}
+
+.legend-section {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.legend-title {
+  font-size: 0.65rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  color: #64748b;
+  margin-bottom: 2px;
+}
+
+.legend-items {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.7rem;
+  color: #94a3b8;
+  white-space: nowrap;
+}
+
+.legend-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.legend-edge-icon {
+  flex-shrink: 0;
+}
+
+.legend-divider {
+  width: 1px;
+  background: #2a2d4a;
+}
